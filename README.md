@@ -32,12 +32,17 @@ Full details are in the [BRIBELUGE COMPANION section](https://github.com/thisisb
 
 - **[Deluge Community firmware](https://github.com/SynthstromAudible/DelugeFirmware)** (GPL-3.0). Bribeluge is a fork of it.
 - **Screen over SysEx, by [bfredl](https://github.com/bfredl).** The 7SEG and OLED mirror is the community firmware's display-over-SysEx feature, first shown in [delugeclient](https://bfredl.github.io/delugeclient/app.html). The companion unpacks the same stream (7-to-8 bit packing with RLE, the inverse of the firmware's `pack_8to7_rle`).
-- **[DEx](https://github.com/silicakes/deluge-extensions), by silicakes.** The reference for driving the mirror (keep-alive, display swap).
+- **[DEx](https://github.com/silicakes/deluge-extensions), by silicakes (MIT).** The best general Deluge web client, and the reference for how the companion drives the mirror (keep-alive, display swap). No DEx code is included; the companion is written from scratch.
 - **MIDI Follow** (community firmware) drives every knob in STOCK mode.
 
 ## How it talks to the Deluge
 
 Plain USB MIDI through Web MIDI with SysEx. No OSC, NRPN or custom USB protocol. SysEx uses Synthstrom's manufacturer ID, `F0 00 21 7B 01 02 ... F7` (`02` is the display command); older docs show `F0 7D`, the developer ID the community used until February 2024. The display mirror is `00 02` / `00 03` / `00 04` out and `40` (OLED) / `41` (7SEG) in. Bribeluge's own messages are `03 <mode>` out and `42` to `4F` and `56` in. The full list is at the top of the script in `index.html` and on the [companion page](https://www.thisisbribery.com/bribeluge/companion/#protocol).
 
+## Licence
+
+Required Notice: Copyright 2026 Bribery (https://thisisbribery.com)
+
+Bribeluge Companion is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md), plus two additional permissions: you can make and sell music with it, and Synthstrom Audible may use it commercially. Free to use, study, change and share for noncommercial purposes; don't sell it. The Bribeluge firmware it talks to is a separate program and stays GPL-3.0.
 
 Not affiliated with or endorsed by Synthstrom Audible.
