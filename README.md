@@ -43,6 +43,6 @@ Plain USB MIDI through Web MIDI with SysEx. No OSC, NRPN or custom USB protocol.
 
 Required Notice: Copyright 2026 Bribery (https://thisisbribery.com)
 
-Bribeluge Companion is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md), plus two additional permissions: you can make and sell music with it, and Synthstrom Audible may use it commercially. Free to use, study, change and share for noncommercial purposes; don't sell it. The Bribeluge firmware it talks to is a separate program and stays GPL-3.0.
+Bribeluge Companion is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md), plus two additional permissions: you can make and sell music with it, and Synthstrom Audible may use it commercially with credit. Free to use, study, change and share for noncommercial purposes; don't sell it. The Bribeluge firmware it talks to is a separate program and stays GPL-3.0.
 
 Not affiliated with or endorsed by Synthstrom Audible.
