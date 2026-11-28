@@ -12,6 +12,10 @@ A second screen for the Synthstrom Deluge running **[BRIBELUGE (Deluge Bribes fi
 - Synth and kit pickers as picture tiles, preset folders as a list you can tap to load.
 - Waveforms for audio clips, sample markers and Start offset, with draggable markers and playheads.
 - Song view (rows and grid) and the arranger, with each clip's steps, playheads and the pads' glows. Tap to launch clips and sections.
+- A hardware-style panel for every engine, and every knob two-way: drag it here and the Deluge follows, turn it there and it moves here.
+- The Deluge's menus whole page: every open level as a column you can tap.
+- Every setting of the sound below the panels (v1.50): oscillators, filters, all four envelopes and LFOs, voice, effects, EQ and drive, sidechain, arp, stutter and the master clip, in blocks on the NAV column down the left.
+- Picture pickers for the engine (SYNTH MODE, as each engine's panel), oscillator types, and crush, saturation and master clip types.
 
 ## STOCK mode: no firmware change
 
