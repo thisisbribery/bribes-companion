@@ -16,6 +16,7 @@ A second screen for the Synthstrom Deluge running **[BRIBELUGE (Deluge Bribes fi
 - The Deluge's menus whole page: every open level as a column you can tap.
 - Every setting of the sound below the panels (v1.50): oscillators, filters, all four envelopes and LFOs, voice, effects, EQ and drive, sidechain, arp, reverb (model, VOID's controls, HPF and LPF), stutter (mode, variation, mix, direction and quantize) and the master clip, in blocks on the NAV column down the left.
 - Picture pickers for the engine (SYNTH MODE, as each engine's panel), oscillator types, and crush, saturation and master clip types.
+- USB audio (v1.55): the USB audio mode, whether the computer is recording the Deluge or playing into it, a map of the eight channels with the tracks on each, and every track's SEND and MAIN to tap.
 
 ## STOCK mode: no firmware change
 
