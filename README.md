@@ -12,9 +12,9 @@ A second screen for the Synthstrom Deluge running **[BRIBELUGE (Deluge Bribes fi
 - Synth and kit pickers as picture tiles, preset folders as a list you can tap to load.
 - Waveforms for audio clips, sample markers and Start offset, with draggable markers and playheads.
 - Song view (rows and grid) and the arranger, with each clip's steps, playheads and the pads' glows. Tap to launch clips and sections.
-- A hardware-style panel for every engine, and every knob two-way: drag it here and the Deluge follows, turn it there and it moves here.
+- A hardware-style panel for every engine, and every knob two-way: drag it here and the Deluge follows, turn it there and it moves here. The 303 panel has the Shikaka Piranha controls and the delay; BROOG has rocker switches in walnut or black.
 - The Deluge's menus whole page: every open level as a column you can tap.
-- Every setting of the sound below the panels (v1.50): oscillators, filters, all four envelopes and LFOs, voice, effects, EQ and drive, sidechain, arp, stutter and the master clip, in blocks on the NAV column down the left.
+- Every setting of the sound below the panels (v1.50): oscillators, filters, all four envelopes and LFOs, voice, effects, EQ and drive, sidechain, arp, reverb (model, VOID's controls, HPF and LPF), stutter (mode, variation, mix, direction and quantize) and the master clip, in blocks on the NAV column down the left.
 - Picture pickers for the engine (SYNTH MODE, as each engine's panel), oscillator types, and crush, saturation and master clip types.
 
 ## STOCK mode: no firmware change
@@ -41,7 +41,7 @@ Full details are in the [BRIBELUGE COMPANION section](https://github.com/thisisb
 
 ## How it talks to the Deluge
 
-Plain USB MIDI through Web MIDI with SysEx. No OSC, NRPN or custom USB protocol. SysEx uses Synthstrom's manufacturer ID, `F0 00 21 7B 01 02 ... F7` (`02` is the display command); older docs show `F0 7D`, the developer ID the community used until February 2024. The display mirror is `00 02` / `00 03` / `00 04` out and `40` (OLED) / `41` (7SEG) in. Bribeluge's own messages are `03 <mode>` out and `42` to `4F` and `56` in. The full list is at the top of the script in `index.html` and on the [companion page](https://www.thisisbribery.com/bribeluge/companion/#protocol).
+Plain USB MIDI through Web MIDI with SysEx. No OSC, NRPN or custom USB protocol. SysEx uses Synthstrom's manufacturer ID, `F0 00 21 7B 01 02 ... F7` (`02` is the display command); older docs show `F0 7D`, the developer ID the community used until February 2024. The display mirror is `00 02` / `00 03` / `00 04` out and `40` (OLED) / `41` (7SEG) in. Bribeluge's own messages are `03 <mode>` out and `42` to `5C` in (`59`, the CPU stream, and `70`, the RAM map, are for the firmware's `tools/deluge_bench.py`, not the app). The full list is at the top of the script in `index.html` and on the [companion page](https://www.thisisbribery.com/bribeluge/companion/#protocol).
 
 ## Licence
 
