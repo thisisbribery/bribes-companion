@@ -6,7 +6,7 @@ A second screen for the Synthstrom Deluge running **[BRIBELUGE (Deluge Bribes fi
 
 **Open it:** https://www.thisisbribery.com/bribeluge/glass/launch/ (setup steps, credits and how it talks to the Deluge: https://www.thisisbribery.com/bribeluge/glass/)
 
-**This repo is the source record of the app as it runs on the site** (version in the page footer, currently v50). It is generated from the site's copy by `scripts/glass_to_repo.py` in [bribery-site](https://github.com/thisisbribery/bribery-site), which drops the site shell and points links at thisisbribery.com: change the site copy, then rerun the script.
+**This repo is the source record of the app as it runs on the site** (version in the page footer, currently v51). It is generated from the site's copy by `scripts/glass_to_repo.py` in [bribery-site](https://github.com/thisisbribery/bribery-site), which drops the site shell and points links at thisisbribery.com: change the site copy, then rerun the script.
 
 **Support:** find it useful? [Buy me a coffee on Ko-fi](https://ko-fi.com/thisisbribery).
 
@@ -16,7 +16,7 @@ A second screen for the Synthstrom Deluge running **[BRIBELUGE (Deluge Bribes fi
 - Synth and kit pickers as picture tiles, preset folders as a list you can tap to load.
 - Waveforms for audio clips, sample markers and Start offset, with draggable markers and playheads.
 - Song view (rows and grid) and the arranger, with each clip's steps, playheads and the pads' glows. Tap a clip's launch pad to launch it, the clip itself to open it, and SONG in the top bar to go back to song view (v44).
-- A hardware-style panel for every engine, and every knob two-way: drag it here and the Deluge follows, turn it there and it moves here. The 303 panel has the Shikaka Piranha controls and the delay; BROOG has rocker switches in walnut or black; BRIBERSAW is a rave flyer with a scope of its saw stack (v45). CHIP is a circuit board with a pixel screen of its wave, for Bribeluge firmware with the CHIP synth (v49; SPEED in Hz and the CHIP filter's MODE, v50). Panels that an oscillator type opens (WAVE, BRIBERSAW) have that oscillator's Type on them, so you can always switch back (v47).
+- A hardware-style panel for every engine, and every knob two-way: drag it here and the Deluge follows, turn it there and it moves here. The 303 panel has the Shikaka Piranha controls and the delay; BROOG has rocker switches in walnut or black; BRIBERSAW is a rave flyer with a scope of its saw stack (v45). CHIP is a circuit board with a pixel screen of its wave, for Bribeluge firmware with the CHIP synth (v49; SPEED in Hz and the CHIP filter's MODE, v50; CHIP in the oscillator and LPF lists, v51, for Bribeluge v1.66). Panels that an oscillator type opens (WAVE, BRIBERSAW) have that oscillator's Type on them, so you can always switch back (v47).
 - The Deluge's menus whole page: every open level as a column you can tap.
 - Every setting of the sound below the panels (v1.50): oscillators, filters, all four envelopes and LFOs, voice, effects, EQ and drive, sidechain, arp, reverb (model, VOID's controls, HPF and LPF), stutter (mode, variation, mix, direction and quantize) and the master clip, in blocks on the NAV column down the left.
 - Picture pickers for the engine (SYNTH MODE, as each engine's panel), oscillator types, and crush, saturation and master clip types.
