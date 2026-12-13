@@ -6,7 +6,7 @@ A second screen for the Synthstrom Deluge running **[BRIBELUGE (Deluge Bribes fi
 
 **Open it:** https://www.thisisbribery.com/bribeluge/glass/launch/ (setup steps, credits and how it talks to the Deluge: https://www.thisisbribery.com/bribeluge/glass/)
 
-**This repo is the source record of the app as it runs on the site** (version in the page footer, currently v61). It is generated from the site's copy by `scripts/glass_to_repo.py` in [bribery-site](https://github.com/thisisbribery/bribery-site), which drops the site shell and points links at thisisbribery.com: change the site copy, then rerun the script.
+**This repo is the source record of the app as it runs on the site** (version in the page footer, currently v62). It is generated from the site's copy by `scripts/glass_to_repo.py` in [bribery-site](https://github.com/thisisbribery/bribery-site), which drops the site shell and points links at thisisbribery.com: change the site copy, then rerun the script.
 
 **Support:** find it useful? [Buy me a coffee on Ko-fi](https://ko-fi.com/thisisbribery).
 
@@ -29,7 +29,7 @@ A second screen for the Synthstrom Deluge running **[BRIBELUGE (Deluge Bribes fi
 
 The selector at the top switches between **STOCK** and **BRIBELUGE**. On connect the page checks which firmware it's talking to and picks for you (a green dot marks what it found); a tap overrides it. STOCK works with plain community firmware 1.3, nothing flashed:
 
-- The Deluge's display mirrored large (7SEG or OLED, and the 7SEG to OLED swap).
+- The Deluge's display mirrored large, 7SEG or OLED. On Bribeluge v1.71+ the OLED view never touches the Deluge's own display: a 7SEG Deluge keeps its 7SEG running and draws the OLED picture for Glass alone.
 - MIDI Follow knobs for the current track, using the firmware's default CC map, with the Deluge's own values shown when MIDI Follow feedback is on. Knobs that don't apply to the track dim.
 - Play, Record, Restart, Tap tempo, Undo, Redo, Loop and Fill (held) as learned MIDI commands.
 - Tempo and the play light from the Deluge's MIDI clock out.
@@ -49,7 +49,7 @@ Full details are in the [BRIBELUGE GLASS section](https://github.com/thisisbribe
 
 ## How it talks to the Deluge
 
-Plain USB MIDI through Web MIDI with SysEx. No OSC, NRPN or custom USB protocol. SysEx uses Synthstrom's manufacturer ID, `F0 00 21 7B 01 02 ... F7` (`02` is the display command); older docs show `F0 7D`, the developer ID the community used until February 2024. The display mirror is `00 02` / `00 03` / `00 04` out and `40` (OLED) / `41` (7SEG) in. Bribeluge's own messages are `03 <mode>` out and `42` to `5C` in (`59`, the CPU stream, and `70`, the RAM map, are for the firmware's `tools/deluge_bench.py`, not the app). The full list is at the top of the script in `index.html` and on the [Glass page](https://www.thisisbribery.com/bribeluge/glass/#protocol).
+Plain USB MIDI through Web MIDI with SysEx. No OSC, NRPN or custom USB protocol. SysEx uses Synthstrom's manufacturer ID, `F0 00 21 7B 01 02 ... F7` (`02` is the display command); older docs show `F0 7D`, the developer ID the community used until February 2024. The display mirror is `00 02` / `00 03` out (plus `00 05`, Bribeluge v1.71+: the OLED view with the hardware display untouched; Glass never sends the `00 04` swap) and `40` (OLED) / `41` (7SEG) in. Bribeluge's own messages are `03 <mode>` out and `42` to `5C` in (`59`, the CPU stream, and `70`, the RAM map, are for the firmware's `tools/deluge_bench.py`, not the app). The full list is at the top of the script in `index.html` and on the [Glass page](https://www.thisisbribery.com/bribeluge/glass/#protocol).
 
 ## Licence
 
