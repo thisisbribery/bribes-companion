@@ -6,12 +6,12 @@ A second screen for the Synthstrom Deluge running **[BRIBELUGE (Deluge Bribes fi
 
 **Open it:** https://www.thisisbribery.com/bribeluge/glass/launch/ (setup steps, credits and how it talks to the Deluge: https://www.thisisbribery.com/bribeluge/glass/)
 
-**This repo is the source record of the app as it runs on the site** (version in the page footer, currently v56). It is generated from the site's copy by `scripts/glass_to_repo.py` in [bribery-site](https://github.com/thisisbribery/bribery-site), which drops the site shell and points links at thisisbribery.com: change the site copy, then rerun the script.
+**This repo is the source record of the app as it runs on the site** (version in the page footer, currently v57). It is generated from the site's copy by `scripts/glass_to_repo.py` in [bribery-site](https://github.com/thisisbribery/bribery-site), which drops the site shell and points links at thisisbribery.com: change the site copy, then rerun the script.
 
 **Support:** find it useful? [Buy me a coffee on Ko-fi](https://ko-fi.com/thisisbribery).
 
 - The Deluge's display mirrored (7SEG or OLED), with every 7-segment abbreviation spelled out in full and a menu item's name and value side by side.
-- Before a Deluge is found, the acid smiley spins under a flashing WAITING TO CONNECT. On connect it takes the whole screen: it grins, the angry brows come down, it shatters into grains of spray paint and BRIBELUGE CONNECTED glitches in, then it fades back to the panel. Once per Deluge connection; a tap skips it (v54).
+- Before a Deluge is found, the acid smiley spins under a flashing WAITING TO CONNECT. On connect it takes the whole screen: it grins, the angry brows come down, it glitches apart the Spider-Verse way (a pixel mosaic, then off-register cyan and magenta blocks on twos fading out through Ben-Day dots, torn rows and moshed chunks over full-resolution dust) and BRIBELUGE CONNECTED glitches in, then it fades back to the panel. Once per Deluge connection; a tap skips it (v54, glitch v57).
 - A top bar with Play, Record, tempo, Back, the select knob and SELECT.
 - The track you're on: a drawing of its engine, its main settings and its engine's own controls as knobs you can tap to open on the Deluge.
 - Synth and kit pickers as picture tiles, preset folders as a list you can tap to load.
