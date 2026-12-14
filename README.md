@@ -6,7 +6,7 @@ A second screen for the Synthstrom Deluge running **[BRIBELUGE (Deluge Bribes fi
 
 **Open it:** https://www.thisisbribery.com/bribeluge/glass/launch/ (setup steps, credits and how it talks to the Deluge: https://www.thisisbribery.com/bribeluge/glass/)
 
-**This repo is the source record of the app as it runs on the site** (version in the page footer, currently v63). It is generated from the site's copy by `scripts/glass_to_repo.py` in [bribery-site](https://github.com/thisisbribery/bribery-site), which drops the site shell and points links at thisisbribery.com: change the site copy, then rerun the script.
+**This repo is the source record of the app as it runs on the site** (version in the page footer, currently v65). It is generated from the site's copy by `scripts/glass_to_repo.py` in [bribery-site](https://github.com/thisisbribery/bribery-site), which drops the site shell and points links at thisisbribery.com: change the site copy, then rerun the script.
 
 **Support:** find it useful? [Buy me a coffee on Ko-fi](https://ko-fi.com/thisisbribery).
 
@@ -23,7 +23,7 @@ A second screen for the Synthstrom Deluge running **[BRIBELUGE (Deluge Bribes fi
 - Every setting of the sound below the panels (v1.50): oscillators, filters, all four envelopes and LFOs, voice, effects, EQ and drive, sidechain, arp, reverb (model, VOID's controls, HPF and LPF), stutter (mode, variation, mix, direction and quantize) and the master clip, in blocks on the NAV column down the left.
 - Picture pickers for the engine (SYNTH MODE, as each engine's panel), oscillator types, and crush, saturation and master clip types.
 - A notice when an oscillator is set to WAVETABLE with no table loaded, such as a WAVE preset without the BVKER wavetable pack on the card (v47).
-- USB audio (v1.55): the USB audio mode, whether the computer is recording the Deluge or playing into it, a map of the eight channels with the tracks on each, and every track's SEND and MAIN to tap.
+- USB audio (v1.77+, the community firmware's multitrack): the USB audio mode, whether the computer is recording the Deluge or playing into it, a map of the four channel pairs (1-2 the main mix, 3-4, 5-6, 7-8 the buses) with the tracks on each, and every track's bus to tap. Firmware v1.55-v1.76 shows the USB status only.
 
 ## STOCK mode: no firmware change
 
