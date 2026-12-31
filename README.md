@@ -6,7 +6,7 @@ A second screen for the Synthstrom Deluge running **[BRIBELUGE (Deluge Bribes fi
 
 **Open it:** https://www.thisisbribery.com/bribeluge/glass/launch/ (setup steps, credits and how it talks to the Deluge: https://www.thisisbribery.com/bribeluge/glass/)
 
-**This repo is the source record of the app as it runs on the site** (version in the page footer, currently v68). It is generated from the site's copy by `scripts/glass_to_repo.py` in [bribery-site](https://github.com/thisisbribery/bribery-site), which drops the site shell and points links at thisisbribery.com: change the site copy, then rerun the script.
+**This repo is the source record of the app as it runs on the site** (version in the page footer, currently v69). It is generated from the site's copy by `scripts/glass_to_repo.py` in [bribery-site](https://github.com/thisisbribery/bribery-site), which drops the site shell and points links at thisisbribery.com: change the site copy, then rerun the script.
 
 **Support:** find it useful? [Buy me a coffee on Ko-fi](https://ko-fi.com/thisisbribery).
 
